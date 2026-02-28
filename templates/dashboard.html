@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Home Control</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='css/dashboard.css')}}">
+    <script src="{{url_for('static',filename='js/dashboard.js')}}"></script>
+</head>
+
+<body>
+
+    <div class="navbar">
+        🏠 Smart Home Dashboard
+    </div>
+
+    <div class="home-power">
+        <h2>Main Home Power</h2>
+        <br>
+        <button onclick="toggle(this)">OFF</button>
+    </div>
+
+    <div class="rooms">
+        <button onclick="showRoom('living')">Living Room</button>
+        <button onclick="showRoom('bedroom')">Bedroom</button>
+        <button onclick="showRoom('kitchen')">Kitchen</button>
+    </div>
+
+    <!-- Living Room -->
+    <div id="living" class="room">
+        <h2>Living Room</h2>
+        <br>
+        <div class="device-grid">
+            <div class="device">
+                <h3>💡 Light</h3>
+                <button onclick="toggle(this)">OFF</button>
+            </div>
+            <div class="device">
+                <h3>📺 TV</h3>
+                <button onclick="toggle(this)">OFF</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bedroom -->
+    <div id="bedroom" class="room">
+        <h2>Bedroom</h2>
+        <br>
+        <div class="device-grid">
+            <div class="device">
+                <h3>🌀 Fan</h3>
+                <button onclick="toggle(this)">OFF</button>
+            </div>
+            <div class="device">
+                <h3>❄️ AC</h3>
+                <button onclick="toggle(this)">OFF</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kitchen -->
+    <div id="kitchen" class="room">
+        <h2>Kitchen</h2>
+        <br>
+        <div class="device-grid">
+            <div class="device">
+                <h3>🔥 Oven</h3>
+                <button onclick="toggle(this)">OFF</button>
+            </div>
+            <div class="device">
+                <h3>💡 Light</h3>
+                <button onclick="toggle(this)">OFF</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

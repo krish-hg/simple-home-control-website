@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-image: url("../img/backImg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    font-family: Arial, sans-serif;
+    padding: 20px; /* prevents touching edges on small screens */
+}
+
+/* Glass card */
+.login-form {
+    width: 100%;
+    max-width: 400px;   /* responsive width */
+    padding: 40px;
+    border-radius: 20px;
+
+    backdrop-filter: blur(15px);
+    background: rgba(0, 0, 0, 0.35);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Heading */
+.login-form h1 {
+    text-align: center;
+    color: white;
+    font-size: 28px;
+}
+
+/* Input group */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.input-group label {
+    color: white;
+    font-size: 14px;
+}
+
+.input-group input {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+/* Button */
+button {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+
+    background: linear-gradient(45deg, #4facfe, #00f2fe);
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* 📱 Mobile Optimization */
+@media (max-width: 480px) {
+    .login-form {
+        padding: 25px;
+        border-radius: 15px;
+    }
+
+    .login-form h1 {
+        font-size: 22px;
+    }
+
+    .input-group input {
+        padding: 10px;
+    }
+}
+
+/* 📲 Tablet Optimization */
+@media (min-width: 481px) and (max-width: 768px) {
+    .login-form {
+        max-width: 450px;
+    }
+}
+ 
